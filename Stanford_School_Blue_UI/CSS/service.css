@@ -1,0 +1,6 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f9ff;color:#092843}
+header{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:15px 40px;box-shadow:0 2px 12px rgba(0,50,100,.12)}
+.logo{display:flex;align-items:center;gap:15px}.logo img{width:70px;height:70px;border-radius:50%}.logo b{font-size:24px;color:#092843;line-height:30px}
+nav{display:flex;gap:30px}nav a{text-decoration:none;color:#092843;font-size:17px;font-weight:bold;padding:10px 5px;transition:.3s}nav a:hover{color:#1976d2}
+.name h2{margin:0;color:#092843}.service{padding:50px 6%;text-align:center;background:linear-gradient(135deg,#eaf5ff,#d9eeff);min-height:85vh}.service h1{color:#07558d;margin-bottom:10px}.service>p{font-size:18px}.service-container{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;margin-top:40px}.box{width:300px;background:white;padding:25px;border-radius:15px;box-shadow:0 5px 18px rgba(0,50,100,.13);transition:.3s}.box h2{color:#07558d}.box p{line-height:1.5}.box:hover{transform:translateY(-5px)}

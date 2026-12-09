@@ -1,0 +1,6 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f9ff;color:#092843}
+header{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:15px 40px;box-shadow:0 2px 12px rgba(0,50,100,.12)}
+.logo{display:flex;align-items:center;gap:15px}.logo img{width:70px;height:70px;border-radius:50%}.logo b{font-size:24px;color:#092843;line-height:30px}
+nav{display:flex;gap:30px}nav a{text-decoration:none;color:#092843;font-size:17px;font-weight:bold;padding:10px 5px;transition:.3s}nav a:hover{color:#1976d2}
+.contact{padding:50px 7%;min-height:85vh;text-align:center;background:linear-gradient(135deg,#eaf5ff,#d9eeff)}.contact h1{color:#07558d;margin-bottom:10px;font-size:38px}.contact>p{font-size:18px}.contact-box{display:flex;justify-content:center;margin-top:40px;gap:35px}.contact-info,.form{width:42%;background:white;padding:28px;border-radius:14px;box-shadow:0 5px 18px rgba(0,50,100,.13)}.contact-info h2{text-align:left;color:#07558d}.contact-info p{text-align:left;margin-top:18px;line-height:1.6}.form input,.form textarea{width:100%;padding:12px;margin-bottom:15px;border:1px solid #b7cce0;border-radius:7px;font-size:15px}.form button{width:100%;padding:13px;background:#1261a8;color:white;border:none;border-radius:7px;font-size:17px;cursor:pointer}.form button:hover{background:#0a4780}

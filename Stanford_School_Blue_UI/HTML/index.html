@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stanford School</title>
+<link rel="stylesheet" href="../CSS/HOME.css">
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="../Images/LOGO.webp" alt="Stanford School Logo">
+<b>STANFORD<br>SCHOOL</b>
+</div>
+<nav>
+<a href="Index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="Gallary.html">Gallery</a>
+<a href="Contact.html">Contact Us</a>
+<a href="service.html">Services</a>
+</nav>
+</header>
+
+<section class="home-section">
+<div class="hero">
+<div class="hero-text">
+<b>NURTURING MINDS. SHAPING FUTURES.</b>
+<h1>Empowering Students To Achieve Excellence</h1>
+<h3>
+At Stanford School, we provide a supportive learning environment that
+nurtures curiosity, creativity, confidence, and academic growth.
+<br><br>
+Our commitment to quality education, character development, and innovation
+helps students become responsible and confident individuals.
+</h3>
+</div>
+</div>
+
+<div class="slider">
+<img class="slide" src="../Images/gallaryPic-1.jpg" alt="Stanford School">
+<img class="slide" src="../Images/gallaryPic-2.jpg" alt="School Campus">
+<img class="slide" src="../Images/gallaryPic-3.jpg" alt="School Activities">
+<img class="slide" src="../Images/gallaryPic-4.jpg" alt="School Events">
+</div>
+
+<div class="home-buttons">
+<button type="button"><b>ADMISSIONS OPEN 2026-27</b></button>
+<button type="button"><b>EXPLORE MORE</b></button>
+</div>
+</section>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+function showSlide() {
+    slides[index].style.display = "none";
+    index++;
+    if (index >= slides.length) index = 0;
+    slides[index].style.display = "block";
+}
+setInterval(showSlide, 3000);
+</script>
+</body>
+</html>
